@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">RecyclerViewApplication</string>
+
+    <string-array name="programs">
+        <item>Law</item>
+        <item>Science</item>
+        <item>Engineering</item>
+        <item>Computer Science</item>
+    </string-array>
+</resources>
